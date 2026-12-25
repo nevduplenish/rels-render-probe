@@ -1,0 +1,7 @@
+{
+  "name": "rels-render-probe",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": { "start": "node probe.mjs" }
+}
